@@ -14,8 +14,10 @@ Open `http://localhost:5173`.
 
 1. Push this folder to GitHub.
 2. Import the repo in Vercel.
-3. Use the project root as the Vercel root directory.
-4. No build command is required.
+3. Use the folder that contains `index.html` as the Vercel root directory.
+4. Set Framework Preset to `Other`.
+5. Leave Build Command empty.
+6. Leave Output Directory empty or set it to `.`.
 
 ## Future Supabase Hooks
 
