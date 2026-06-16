@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Dash 2</title>
+    <meta
+      name="description"
+      content="A colorful rhythm runner prototype built with HTML canvas."
+    >
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="gameCanvas" aria-label="Neon Dash 2 game"></canvas>
+
+      <div class="hud" aria-live="polite">
+        <div class="metric">
+          <span>Score</span>
+          <strong id="scoreValue">0</strong>
+        </div>
+        <div class="metric">
+          <span>Best</span>
+          <strong id="bestValue">0</strong>
+        </div>
+        <div class="metric hide-small">
+          <span>Speed</span>
+          <strong id="speedValue">1.0x</strong>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button class="icon-button" id="soundButton" type="button" aria-label="Toggle sound">
+          <span id="soundIcon">Sound</span>
+        </button>
+        <button class="icon-button" id="pauseButton" type="button" aria-label="Pause">
+          <span id="pauseIcon">Pause</span>
+        </button>
+      </div>
+
+      <section class="menu is-visible" id="menu" aria-label="Game menu">
+        <div class="menu-panel">
+          <p class="eyebrow">Prototype Runner</p>
+          <h1>Neon Dash 2</h1>
+          <p class="tagline" id="menuTagline">Color, rhythm, jump, survive.</p>
+
+          <div class="swatches" aria-label="Palette selector">
+            <button class="swatch active" type="button" data-theme="spectrum" aria-label="Spectrum palette"></button>
+            <button class="swatch" type="button" data-theme="candy" aria-label="Candy palette"></button>
+            <button class="swatch" type="button" data-theme="solar" aria-label="Solar palette"></button>
+            <button class="swatch" type="button" data-theme="ocean" aria-label="Ocean palette"></button>
+          </div>
+
+          <div class="menu-actions">
+            <button class="primary-button" id="startButton" type="button">Start Run</button>
+            <button class="secondary-button" id="resetBestButton" type="button">Reset Best</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
